@@ -42,21 +42,12 @@ The plugin architecture is simple; it usually consists of a single file. To inst
 
     If the code is correct, the plugin will be active immediately.
 
+### Share Your Creation
 
+If you have developed a plugin that would be useful to others, consider submitting it to the [Waypanel Plugins Extra](https://github.com/killown/waypanel-plugins-extra) repository. 
 
-### 6. Structural Protocol
+We encourage community contributions—simply submit a Pull Request to the `community/` folder.
 
-The AI identifies files using these unique delimiters provided by the scraper:
-
-    Start: # ==== FILE: path/to/file.ext ====
-    End: # ==== END OF FILE: path/to/file.ext ====
-
-
-
-
-
-
-───────────────────────────────────────────────────────────────────────
 
 ───────────────────────────────────────────────────────────────────────
 
