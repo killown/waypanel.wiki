@@ -49,7 +49,7 @@ If you have developed a plugin that would be useful to others, consider submitti
 We encourage community contributions—simply submit a Pull Request to the `community/` folder.
 
 
-───────────────────────────────────────────────────────────────────────
+────────────────────────────────────────────────────────
 
 
 Waypanel Plugin Development
