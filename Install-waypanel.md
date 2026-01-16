@@ -37,7 +37,7 @@ Ensure the following plugins are enabled in your ~/.config/wayfire.ini:
     python run.py # This will set up the venv automatically and run the panel
 
 
-#### Alternative options:
+#### More install options:
 
 ###### install from AUR
     yay -S waypanel-git
