@@ -1,6 +1,6 @@
 ### Building plugins with AI
 
-This document explains how to use the scraper.py tool to generate a context file that allows an AI to build Waypanel plugins while adhering to strict architectural rules.
+This document explains how to use the [scraper.py](https://github.com/killown/waypanel/blob/main/tools/scraper.py) tool to generate a context file that allows an AI to build Waypanel plugins while adhering to strict architectural rules.
 1. Generate the Context File
 
 Run the script from your terminal at the project root. python3 tools/scraper.py --input . --output waypanel_context.txt
