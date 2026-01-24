@@ -18,15 +18,15 @@ Ensure the following plugins are enabled in your ~/.config/wayfire.ini:
 
 ##### Archlinux deps:
 
-    sudo pacman -S gtk4-layer-shell gobject-introspection vala playerctl python-gobject wayland-protocols ninja mesa playerctl libadwaita bluez-tools wl-clipboard
+    sudo pacman -S gtk4-layer-shell gobject-introspection vala python-gobject wayland-protocols ninja mesa libadwaita bluez-tools
 
 ##### Fedora Deps:
 
-    sudo dnf install gtk4 gtk4-layer-shell-devel.x86_64 gobject-introspection vala playerctl python3-gobject ninja libadwaita bluez-tools python3-uv.noarch python-devel wl-clipboard
+    sudo dnf install gtk4 gtk4-layer-shell-devel.x86_64 gobject-introspection vala python3-gobject ninja libadwaita bluez-tools python3-uv.noarch python-devel
 
 ##### Ubuntu Deps:
 
-    sudo apt install libgtk-4-dev libgtk4-layer-shell-dev gobject-introspection valac playerctl python3-gi ninja-build libadwaita-1-dev bluez-tools python3-dev python3.13-venv wl-clipboard
+    sudo apt install libgtk-4-dev libgtk4-layer-shell-dev gobject-introspection valac python3-gi ninja-build libadwaita-1-dev bluez-tools python3-dev python3.13-venv
 
 ## install `waypanel`
 
