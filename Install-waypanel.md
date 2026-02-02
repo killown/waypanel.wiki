@@ -70,3 +70,6 @@ https://github.com/user-attachments/assets/459a0581-047f-447c-8f50-8ce32adcb723
     To adjust panel settings, open the app-launcher and click in settings or edit ~/.config/waypanel/config directly.
 
 https://github.com/user-attachments/assets/0902666a-2aa8-44aa-8969-fd6283a8de3d
+
+### Tips
+running a new waypanel instance will restart the panel
